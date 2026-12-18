@@ -5,7 +5,7 @@ const svg = name => '<svg aria-hidden="true"><use href="#'+name+'"/></svg>'
 all('a[href^="https:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})
 all('[data-angle]').forEach(b=>b.onclick=()=>{
   all('[data-angle]').forEach(a=>a.setAttribute('aria-pressed',a===b))
-  all('[data-view]').forEach(p=>p.querySelector('img').src='assets/'+b.dataset.angle+'-'+p.dataset.view+'.webp')
+  all('[data-view]').forEach(p=>p.querySelector('img').src='assets/'+b.dataset.angle+'-'+p.dataset.view+'.webp'+(p.dataset.view==='after'?'?v=green1':''))
 })
 all('[data-view]').forEach(b=>b.onclick=()=>{
   const img=b.querySelector('img')
@@ -17,7 +17,7 @@ all('dialog').forEach(d=>d.addEventListener('click',ev=>{if(ev.target===d)d.clos
 $('#load').onclick=()=>{
   const stage=$('.stage'),frame=document.createElement('iframe')
   frame.title='Модель ГАЗели с шестью ракурсами'
-  frame.src='model.html'
+  frame.src='model.html?v=green1'
   $('#load').textContent='Загружаю 3D…'
   $('#load').disabled=true
   frame.onload=()=>{stage.classList.add('loaded')}
