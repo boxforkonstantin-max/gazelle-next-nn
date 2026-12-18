@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6f2">
+<meta name="robots" content="noindex,nofollow">
+<title>ГАЗель NEXT с передком NN — проект, 3D и расчёт стоимости в BYN</title>
+<meta name="description" content="Сравнение двух ракурсов, наружная модель ГАЗели с тентом 3,09 м и перечень деталей передка NN с расчётом в BYN.">
+<link rel="icon" type="image/svg+xml" href="truck.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="parts.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="start">
+<a class="skip" href="#main">К содержанию</a>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7L12 2Zm0 20V12l9-5M3 7l9 5"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5H7m12 0v12"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></symbol>
+</svg>
+<header><div class="wrap top">
+<a class="brand" href="#start"><img src="truck.svg" alt="" width="47" height="32">ГАЗель <span>NEXT / NN</span></a>
+<nav aria-label="Разделы"><a href="#compare">Было и стало</a><a href="#model">3D-модель</a><a href="#work">Переделка</a><a href="#parts">Детали и цены</a><a href="#files">Файлы <svg><use href="#down"/></svg></a></nav>
+</div></header>
+<main id="main">
+<section id="compare" class="wrap hero">
+<div class="intro">
+<div class="tag"><b></b> Проект переоборудования</div>
+<h1>ГАЗель NEXT<br> с передком <em>NN</em></h1>
+<p class="lead">Изумрудный металлик по образцу BMW&nbsp;XM. Вместо рефрижератора — бортовая платформа с серым тентом длиной 3,09&nbsp;м.</p>
+<div class="actions"><a class="btn" href="#parts">Детали и цены <svg><use href="#arrow"/></svg></a><a class="btn line" href="#model"><svg><use href="#cube"/></svg> Смотреть 3D</a></div>
+</div>
+<div class="comparison">
+<div class="photos">
+<button class="photo" data-view="before" type="button" aria-label="Увеличить фото исходной ГАЗели"><img src="assets/angle-before.webp" fetchpriority="high" alt="Красная ГАЗель NEXT с рефрижератором"><span>Было</span><svg><use href="#expand"/></svg></button>
+<button class="photo" data-view="after" type="button" aria-label="Увеличить визуализацию проекта"><img src="assets/angle-after.webp" fetchpriority="high" alt="Проект зелёной ГАЗели с передком NN и тентом"><span>Стало · проект</span><svg><use href="#expand"/></svg></button>
+</div>
+<div class="under"><div class="toggle" role="group" aria-label="Ракурс для сравнения"><button type="button" data-angle="angle" aria-pressed="true">В три четверти</button><button type="button" data-angle="front" aria-pressed="false">Спереди</button></div>
+<small>Слева фото, справа визуализация</small></div>
+</div>
+</section>
+<div class="wrap specs" aria-label="Параметры проекта">
+<div><small>Оценка цены деталей</small><strong>5 277,23 <i>BYN</i></strong></div>
+<div><small>Колёсная база</small><strong>3 145 <i>мм</i></strong></div>
+<div><small>Длина по модели</small><strong>5 630 <i>мм</i></strong></div>
+<div><small>Высота с тентом</small><strong>2 850 <i>мм</i></strong></div>
+</div>
+
+<section id="model" class="block wrap">
+<div class="sectionhead"><div><div class="tag">01 / Геометрия</div><h2>3D-модель 1:1</h2></div>
+<a class="textlink" href="model.html" target="_blank" rel="noopener">В отдельном окне <svg><use href="#out"/></svg></a></div>
+<div class="modelgrid">
+<div class="stage">
+<img loading="lazy" src="assets/03-model.webp" alt="Рендер наружной модели ГАЗели" width="1280" height="853">
+<button id="load" class="btn"><svg><use href="#cube"/></svg> Вращать в 3D</button>
+</div>
+<div class="stats"><h3>Короткое шасси NEXT</h3>
+<p>Для кузова около 3,1 м за основу взята схема <a href="https://gazauto.kz/upload/GAZelle_NEXT_bortovoi_avto.pdf#page=2">A21R22 / A21R23</a>. Точную модификацию машины по фото установить нельзя.</p>
+<dl>
+<div><dt>Под тентом, мм</dt><dd>3 090 × 2 078 × 1 900</dd></div>
+<div><dt>По зеркалам, мм</dt><dd>2 513</dd></div>
+<div><dt>Крыша кабины, мм</dt><dd>2 140</dd></div>
+<div><dt>Колея спереди / сзади, мм</dt><dd>1 750 / 1 560</dd></div>
+<div><dt>Свесы по оценке, мм</dt><dd>880 / 1 605</dd></div>
+</dl>
+<p>Высота тента в модели складывается из высоты настила 950 мм и 1 900 мм внутри. Длина принята по NEXT. Фактический вылет бампера NN нужно измерить.</p>
+<a class="textlink" href="files/Gazelle-A3.pdf">Лист с размерами · PDF <svg><use href="#out"/></svg></a>
+</div>
+</div>
+<div class="renders">
+<a href="files/05-side.png"><img loading="lazy" src="assets/05-side.webp" alt="Боковая проекция ГАЗели"><span>Сбоку</span></a>
+<a href="files/06-front.png"><img loading="lazy" src="assets/06-front.webp" alt="Проекция передка NN"><span>Спереди</span></a>
+<a href="files/04-detail.png"><img loading="lazy" src="assets/04-detail.webp" alt="Рендер кабины крупным планом"><span>Передок</span></a>
+</div>
+<p class="fine">Вращайте машину мышью или пальцем. Для приближения используйте колесо мыши или жест двумя пальцами. Единица длины в GLB — метр. Внешние панели и шасси смоделированы приближённо. Крепежа, проводки и салона в модели нет. Для изготовления деталей нужны обмеры. Визуализации «Стало» созданы по фото с помощью ИИ, поэтому мелкие детали могут отличаться от 3D-модели.</p>
+</section>
+
+<section id="work" class="dark block"><div class="wrap">
+<div class="tag">02 / Работы</div>
+<h2>Что менять на NEXT</h2>
+<div class="workgrid">
+<div class="references">
+<figure><a href="assets/donor.webp"><img loading="lazy" src="assets/donor.webp" alt="Белая ГАЗель NN с чёрным бампером и хромированной планкой"></a><figcaption>Образец передка · белая ГАЗель NN</figcaption></figure>
+<figure class="sample"><a href="assets/sample.webp"><img loading="lazy" src="assets/sample.webp" alt="Образец изумрудного металлика BMW XM"></a><figcaption>Образец цвета · BMW XM</figcaption></figure>
+</div>
+<ol class="steps">
+<li><h3>Капот и оба передних крыла</h3><p>Контур новых фар меняет стык крыла и капота. В <a href="https://motor.ru/news/gazelle-next-to-nn-05-04-2025.htm">переделке «Луидора»</a> меняли оба крыла. На красной машине повторители стоят в крыльях. В расчёте выбраны <a href="https://vta-gaz.ru/katalog/zapchasti-gazel-nn/krylo-perednee-gazel-nn-sobol-nn-levoe-pod-povtoritel/">крылья с отверстиями</a>, чтобы оставить зеркала NEXT. Сверьте вырезы и защёлки.</p></li>
+<li><h3>Бампер, решётка и противотуманки</h3><p>На фото <a href="https://vta-gaz.ru/katalog/zapchasti-gazel-nn/bamper-v-sbore-gazel-nn/">бампера в сборе</a> видны решётка и хромированная планка. Попросите продавца показать обратную сторону, опоры, эмблему и вставки. Если вставки уже есть, вычтите 40,28 BYN. Под противотуманные фары нужны вставки с отверстием.</p></li>
+<li><h3>Пара LED-фар и подключение</h3><p>Запросите фото наклеек и задних разъёмов обеих фар. Берите пару одной версии с модулями и ответными колодками с проводами. Автоэлектрик должен сравнить схемы NEXT и NN, питание, массу, управление светом и корректор. Готовый переходник для этой машины пока не подтверждён.</p></li>
+<li><h3>Примерка до окраски</h3><p>Мастер проверяет рамку радиатора, основание бампера, петли, замок и страховочный крючок. Затем выставляет зазоры у дверей, фар и арок, проверяет бачок, впуск и воздушные каналы. У <a href="https://rusautoopt.ru/ramka-radiatora-gazel-next-televizor-a21r23-8401052.html">рамки A21R23-8401052</a> указаны обе модели. Решение о замене примите по точкам крепления.</p></li>
+<li><h3>Тент и цвет кабины</h3><p>В проекте мастерская снимает холодильную установку, обтекатель и изотермический фургон. Для тента потребуется платформа с бортами, каркасом и пологом. Проверьте подрамник, крепления и нагрузку по осям. Колористу нужен пробный выкрас при дневном свете. По фотографии код эмали определить нельзя.</p></li>
+<li><h3>Проверка перед выездом</h3><p>Проверьте обе ступени запирания капота, работу габаритов, дневных огней, поворотников, ближнего и дальнего света, корректора и противотуманных фар. Поручите сервису считать ошибки и отрегулировать свет на стенде.</p></li>
+</ol>
+</div>
+<aside class="reg"><strong>До начала работ в Беларуси</strong><p>Уточните в ГАИ по документам машины, какие согласования и изменения регистрационных данных потребуются для замены кузова, светотехники и цвета. Общий порядок проверки конструкции и исключения описаны в <a href="https://standartno.by/upload/pdf/tr-ts-018-2011-o-bezopasnosti-kolesnyh-transportnyh-sredstv.pdf#page=48">пп. 75–80 ТР ТС 018/2011</a>.</p></aside>
+</div></section>
+<section class="wrap block" id="parts">
+<div class="sectionhead"><div><div class="tag">03 / Закупка · 18 декабря 2026</div><h2>Детали и цены</h2></div>
+<a class="btn line" download href="files/parts-BYN.csv"><svg><use href="#down"/></svg> Все 59 позиций · CSV</a></div>
+<div class="estimate">
+<div><small>Оценка основного набора · 10 шт.</small><strong>5 277,23 <i>BYN</i></strong>
+<p>Из них пара головных фар — 2&nbsp;453,68&nbsp;BYN.</p></div>
+<div><p>Цены российских магазинов пересчитаны по <a href="https://api.nbrb.by/exrates/rates/RUB?parammode=2&amp;ondate=2026-12-18">курсу НБРБ</a> на 18.12.2026. За 100 RUB принято 3,6622 BYN. Округление до копеек за штуку. Цену и наличие оригиналов у белорусских поставщиков ещё нужно подтвердить.</p>
+<p>В сумму не входят дополнительные крепления, жгуты, монтаж, окраска, доставка, демонтаж рефрижератора и платформа с тентом. Год выпуска, двигатель и маркировки фар неизвестны. До оплаты сверьте применимость по VIN и деталям донора.</p></div>
+</div>
+<div class="tools">
+<div id="filters" role="group" aria-label="Разделы перечня"></div>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="Название или артикул" aria-label="Найти по названию или артикулу во всех разделах"></label>
+</div>
+<div id="explain" aria-live="polite"></div>
+<noscript>Для фильтров нужен JavaScript. <a href="files/parts-BYN.csv">Скачать полный список в CSV</a>.</noscript>
+<div id="catalog"></div>
+<div class="request">
+<div><h3>Где уточнить цену в Беларуси</h3><p>В сети <a href="https://belgaz.by/zap/adresa-magazinov-detali-mashin.html">«Детали машин»</a> в Минске можно запросить стоимость в BYN и сверить артикулы.</p><p>Бабушкина, 25Б · <a href="tel:+375173099391">+375 17 309-93-91</a><br>Путейская, 11/12 · <a href="tel:+375173099364">+375 17 309-93-64</a></p></div>
+<div><h3>Запрос поставщику</h3><p>Текст содержит основной набор и вопросы о крепеже, проводке и комплектности. Отправку выполняет покупатель.</p><button class="btn" id="quote">Открыть текст запроса <svg><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<section id="files" class="block"><div class="wrap">
+<div class="tag">04 / Материалы</div><h2>Файлы проекта</h2>
+<div class="downloads">
+<a href="files/Gazelle.glb" download>3D-модель <small>GLB · 9,1 МБ</small></a>
+<a href="files/Gazelle-Blender.zip" download>Сцена Blender с камерами <small>ZIP · 10,0 МБ</small></a>
+<a href="model.html" download="Gazelle.html">3D без интернета <small>HTML · 13 МБ</small></a>
+<a href="files/Gazelle-A3.pdf" download>Размеры на A3 · 1:25 <small>PDF · 2,1 МБ</small></a>
+<a href="files/03-model.png" download>Общий вид <small>PNG · 1,4 МБ</small></a>
+<a href="files/04-detail.png" download>Кабина крупно <small>PNG · 1,8 МБ</small></a>
+<a href="files/05-side.png" download>Боковая проекция <small>PNG · 1,3 МБ</small></a>
+<a href="files/06-front.png" download>Передняя проекция <small>PNG · 0,8 МБ</small></a>
+<a href="assets/angle-after.webp" download>Визуализация в три четверти <small>WebP</small></a>
+<a href="assets/front-after.webp" download>Визуализация спереди <small>WebP</small></a>
+<a href="files/parts-BYN.csv" download>Перечень для покупки <small>CSV · BYN</small></a>
+</div>
+<p class="fine">Для просмотра 3D нужен браузер с WebGL 2. В Blender можно выбрать капот, фары и бампер отдельно. Печатайте PDF в альбомной ориентации на A3 при 100 % без подгонки. Контрольная линия должна быть ровно 100 мм.</p>
+<details><summary>Каталоги, руководства и источники цен</summary>
+<ul>
+<li>Размеры и внешний вид по материалам ГАЗ — <a href="https://gazauto.kz/upload/GAZelle_NEXT_bortovoi_avto.pdf#page=2">NEXT, с. 2</a> и <a href="https://azgaz.ru/upload/bbf9f856-657e-45d7-9039-a8440a2ae822.pdf#page=27">NN, с. 27–28</a>.</li>
+<li><a href="https://motor.ru/news/gazelle-next-to-nn-05-04-2025.htm">Пример переоборудования NEXT</a> и <a href="https://www.kolesa.ru/article/nizhny-novgorod-new-next-ili-new-now-vse-podrobnosti-o-gazel-nn">обзор конструкции NN</a>.</li>
+<li>Узлы NEXT — <a href="https://gazel-rukovodstvo.ru/next/g087.html">блок-фары</a> и <a href="https://www.gazel-rukovodstvo.ru/next/g120.html">крепление бампера</a>.</li>
+<li>Цены <a href="https://vta-gaz.ru/katalog/zapchasti-gazel-nn/">ВТА</a>, <a href="https://detaligaz66.ru/catalog/avtozapchasti-gazel-nn/page-all">«Детали ГАЗ 66»</a> и других продавцов приведены по карточкам в строках перечня. Текущая цена может измениться.</li>
+<li><a href="https://startvolt.com/upload/iblock/ef4/b456fc1cd436b7ba5d45fb426aed1592.pdf#page=1">Каталог аналогов STARTVOLT</a>. Для SHL 0343L и SHL 0343R указана архивная акционная цена <a href="https://ozon.by/category/fary-na-gazel/">Ozon Беларусь</a>. Эти фары исключены из итога.</li>
+<li><a href="https://www.nbrb.by/statistics/rates/ratesdaily">Официальные курсы НБРБ</a>. Для проверки расчёта выберите 18 декабря 2026 года.</li>
+</ul>
+</details>
+</div></section>
+</main>
+<footer><div class="wrap"><span>ГАЗель NEXT / NN · Проект внешнего вида</span><a href="#start">Наверх ↑</a></div></footer>
+<dialog id="light"><form method="dialog"><button aria-label="Закрыть">×</button></form><img alt=""><a download>Скачать изображение</a></dialog>
+<dialog id="supplier"><form method="dialog"><button aria-label="Закрыть">×</button></form><h3>Запрос цен в BYN</h3><textarea aria-label="Текст для поставщика" rows="15"></textarea><button id="copy" class="btn">Скопировать</button><p aria-live="polite"></p></dialog>
+</body>
+</html>
